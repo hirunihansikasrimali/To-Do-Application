@@ -7,7 +7,7 @@
 body{
     width: 100%;
     min-height: 100vh;
-    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx1X0bmWEfWxcZzTZARs3VbljhuSN5XOKpv-ivVu2T9Q&s);
+    background: url(images/background.jpg);
     object-fit: cover;
     display: flex;
     justify-content: center;
@@ -15,7 +15,7 @@ body{
 }
 
 .card{
-    width: 50%;
+    width: 40%;
     height: 200px;
     padding: 40px;
     background: rgba(255, 255, 255, 0.1);
